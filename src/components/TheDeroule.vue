@@ -122,7 +122,7 @@ function setDot(el: unknown, i: number) {
           <line x1="4" y1="17" x2="200" y2="17" stroke="#283D38" stroke-width="1.6" />
           <circle cx="72" cy="17" r="6" fill="#FF7369" />
           <circle cx="126" cy="17" r="6" fill="#FF7369" />
-          <path :d="PLANE_PATH" transform="translate(222 17) rotate(90) scale(0.34) translate(-32 -32)" fill="#283D38" />
+          <path :d="PLANE_PATH" transform="translate(214 17) rotate(90) scale(0.34) translate(-32 -32)" fill="#283D38" />
         </svg>
         <div class="flight-end flight-end--right">
           <span class="flight-time">02h00</span>
